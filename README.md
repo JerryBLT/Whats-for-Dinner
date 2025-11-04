@@ -43,7 +43,7 @@ A 3-screen **Jetpack Compose navigation app** for browsing, viewing, and adding 
     }
     launchSingleTop = true
     restoreState = true
-}`) To fix replaced it with `if (screen == Routes.Home) {
+}`) To fix i replace it with `if (screen == Routes.Home) {
     nav.popBackStack(Routes.Home.route, inclusive = false)
 } else {
     nav.navigate(screen.route) {
